@@ -8,7 +8,7 @@ export const SITE = {
   phoneHref: "tel:+33652805562",
   // Numéro WhatsApp au format international, sans + ni espaces
   whatsapp: "33652805562",
-  email: "contact@2msecurite.fr",
+  email: "contact@3sgrandsud2msecurite.com",
   zone: "Montpellier · Hérault · Occitanie",
   address: "73 rue Robert de Cotte, Appt 64",
   city: "34080 Montpellier",
