@@ -1,3 +1,5 @@
 node_modules
 .DS_Store
 *.log
+source/dist
+source-v2/dist
